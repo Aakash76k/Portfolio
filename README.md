@@ -1,19 +1,110 @@
-# React + Vite
+# 🚀 My Portfolio — MERN Stack
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive portfolio website built using the MERN stack, featuring an admin dashboard, authentication, and project management.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive portfolio website
+- Admin login with JWT authentication
+- Protected dashboard routes
+- Manage portfolio projects
+- REST API using Node.js and Express.js
+- MongoDB database integration
+- React + Vite frontend
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+**Frontend**
+- React.js
+- Vite
+- JavaScript
+- CSS / Tailwind CSS (where used)
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JSON Web Token (JWT)
 
-## Expanding the Oxlint configuration
+## 📸 Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Home Page
+![Home Page](./my-portfolio/screenshots/home.png)
+
+### About Page
+![About](./my-portfolio//screenshots/about.png)
+
+### Project
+![Project](./my-portfolio/screenshots/project.png)
+
+### Hire
+![Hire](./my-portfolio/screenshots/hire.png)
+
+
+### Admin Pannel
+![Admin](./my-portfolio/screenshots/adminpannel.png)
+
+## 📂 Project Structure
+
+```text
+my-portfolio/
+├── client/       # React frontend
+├── server/       # Express backend
+├── screenshots/  # Project screenshots
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd my-portfolio
+```
+
+### 2. Setup the frontend
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+### 3. Setup the backend
+
+Open another terminal:
+
+```bash
+cd server
+npm install
+npm run dev
+```
+
+Create a `.env` file inside the `server` folder and configure your environment variables:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
+
+Use the actual variable names required by your backend code. Never commit your `.env` file or real credentials.
+
+## 🔐 Security
+
+- Environment variables are stored in `.env`.
+- Admin routes use authentication middleware.
+- Keep database credentials and JWT secrets private.
+
+## 👨‍💻 Author
+
+**Aakash**
+
+Full Stack Developer | MERN Stack | Gen AI
+
+---
+
+⭐ If you find this project useful, consider giving it a star!

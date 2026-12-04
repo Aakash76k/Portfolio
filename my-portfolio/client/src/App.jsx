@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Loading from "./components/Loading";
 import Footer from "./components/Footer";
+import Chatbot from "./components/Chatboat";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -13,17 +14,24 @@ import Education from "./pages/Education";
 import Contact from "./pages/Contact";
 import HireMe from "./pages/HireMe";
 
+import AdminLogin from "./pages/AdminLogin";
+import AdminDashboard from "./pages/AdminDashboard";
 
 function App() {
   const [loading, setLoading] = useState(true);
+  const location = useLocation();
 
   useEffect(() => {
     const timer = setTimeout(() => {
       setLoading(false);
-    }, 3000);
+    }, 1000);
 
     return () => clearTimeout(timer);
   }, []);
+
+  const isAdminPage =
+    location.pathname === "/admin-login" ||
+    location.pathname === "/admin-dashboard";
 
   if (loading) {
     return <Loading />;
@@ -31,7 +39,8 @@ function App() {
 
   return (
     <>
-      <Navbar />
+      {!isAdminPage && <Navbar />}
+      {!isAdminPage && <Chatbot />}
 
       <Routes>
         <Route path="/" element={<Home />} />
@@ -41,8 +50,13 @@ function App() {
         <Route path="/education" element={<Education />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/hire-me" element={<HireMe />} />
+
+        {/* Admin Routes */}
+        <Route path="/admin-login" element={<AdminLogin />} />
+        <Route path="/admin-dashboard" element={<AdminDashboard />} />
       </Routes>
-     <Footer/>
+
+      {!isAdminPage && <Footer />}
     </>
   );
 }

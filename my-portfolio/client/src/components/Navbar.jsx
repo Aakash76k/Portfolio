@@ -23,8 +23,6 @@ const Navbar = () => {
 
   return (
     <nav
-      data-aos="fade-down"
-      data-aos-duration="1000"
       className="fixed left-0 top-0 z-50 w-full border-b border-white/10 bg-gray-950/90 backdrop-blur-md"
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">

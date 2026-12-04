@@ -25,11 +25,11 @@ const Education = () => {
 
     {
       year: "Jan 2025 - Jun 2025",
-      role: "Frontend Developer Intern",
-      company: "Sketchcom Engineering and Design Pvt. Ltd",
-      location: "India",
+      field: "Frontend Developer Intern",
+      degree: "Sketchcom Engineering and Design Pvt. Ltd",
+      location: "Delhi",
       description:
-        "Worked as a Frontend Developer Intern, where I developed responsive and user-friendly web interfaces using HTML, CSS, and JavaScript. Gained practical experience in building and improving frontend features for real-world projects.",
+        "Worked as a Frontend Developer Intern, where I developed responsive and user-friendly web interfaces using HTML, CSS,JavaScript,React, Python and MySql Gained practical experience in building and improving frontend features for real-world projects.",
       skills: [
         "HTML",
         "CSS",
@@ -63,7 +63,7 @@ const Education = () => {
       location: "Haryana, India",
       description:
         "Completed senior secondary education with a focus on mathematics, science, and computer-related subjects.",
-      skills: ["Mathematics", "Physics", "Computer Science"],
+      skills: ["Mathematics", "Physics", "Chemistry", "Computer Science"],
     },
   ];
 
